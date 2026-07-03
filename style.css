@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+body{
+    font-family: Georgia, serif;
+
+    padding: 20px;
+}
+
+
+/* Main Heading */
+.main-heading{
+    text-align: center;
+
+    font-size: 60px;
+
+    margin-bottom: 30px;
+}
+
+
+/* Navbar */
+.navbar{
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    border: 2px solid black;
+
+    padding: 25px 0;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    color: gray;
+}
+
+
+/* Top Section */
+.top-section{
+    display: flex;
+}
+
+
+/* Common News Box */
+.news-box{
+    width: 33.33%;
+
+    border: 2px solid black;
+
+    padding: 20px;
+
+    min-height: 500px;
+}
+
+
+/* Headings */
+.news-box h2,
+.bottom-left h2,
+.bottom-right h2{
+    text-align: center !important;
+
+    font-style: italic;
+
+    font-size: 22px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Paragraphs */
+.news-box p,
+.bottom-left p,
+.bottom-right p{
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+/* Center Image */
+.center-news img{
+    width: 350px !important;
+    min-height: 30px !important;
+
+    display: block;
+
+    margin: 20px auto;
+}
+
+
+/* Bottom Section */
+.bottom-section{
+    display: flex;
+}
+
+
+/* Bottom Left */
+.bottom-left{
+    width: 33.33%;
+
+    border: 2px solid black;
+
+    padding: 20px;
+}
+
+
+/* Bottom Right */
+.bottom-right{
+    width: 66.66%;
+
+    border: 2px solid black;
+
+    padding: 20px;
+}
